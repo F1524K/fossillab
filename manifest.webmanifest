@@ -1,0 +1,19 @@
+{
+    "description":  "Paleontoloji ve fosil ogrenme uygulamasi",
+    "short_name":  "FossilLab",
+    "background_color":  "#07111f",
+    "icons":  [
+                  {
+                      "purpose":  "any maskable",
+                      "type":  "image/svg+xml",
+                      "sizes":  "any",
+                      "src":  "./icon.svg"
+                  }
+              ],
+    "orientation":  "portrait",
+    "theme_color":  "#07111f",
+    "display":  "standalone",
+    "name":  "FossilLab",
+    "scope":  "./",
+    "start_url":  "./index.html"
+}
